@@ -328,9 +328,9 @@ static constexpr int MC_PULL_DEADBAND_PCT_HIGH = 70;
     static constexpr int   MC_LOAD_S1_HARD_STOP_PCT  = 95;  // bezpiecznik
     static constexpr int   MC_LOAD_S1_HARD_HYS       = 2;   // wróć dopiero < (HARD_STOP - HYS)
     // Stage2 (hold_load)
-    static constexpr float MC_LOAD_S2_HOLD_TARGET_PCT    = 90.0f;
+    static constexpr float MC_LOAD_S2_HOLD_TARGET_PCT    = 45.0f;
     static constexpr float MC_LOAD_S2_HOLD_BAND_LO_DELTA = 0.3f;   // push_hi = hold_target - delta
-    static constexpr float MC_LOAD_S2_PUSH_START_PCT     = 80.0f;  // start push PWM
+    static constexpr float MC_LOAD_S2_PUSH_START_PCT     = 40.0f;  // start push PWM
     static constexpr float MC_LOAD_S2_PWM_HI             = 480.0f;
     static constexpr float MC_LOAD_S2_PWM_LO             = 1000.0f;
     // ===== ON_USE CONTROL =====
